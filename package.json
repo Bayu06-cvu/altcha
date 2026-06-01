@@ -114,7 +114,7 @@
     "typescript": "^5.5.4",
     "vite": "^7.1.7",
     "vite-plugin-string": "^1.2.3",
-    "vitest": "^3.0.8"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@altcha/crypto": "^0.0.1"
